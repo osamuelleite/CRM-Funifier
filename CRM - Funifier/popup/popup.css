@@ -1,0 +1,149 @@
+
+#crm-integration-panel {
+  width: 22%;
+  height: 100vh;
+  background: #FFF;
+  border: 1px solid #ccc;
+  overflow-y: auto;
+  position: fixed;
+  right: 0;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+}
+
+
+.crm-header {
+  position: relative;
+  left: 0;
+  top: 0;
+  width: 100%;
+  text-align: center;
+}
+
+
+.crm-login-container {
+  padding: 32px 18px 18px 18px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #fff;
+}
+
+
+.crm-header h2 {
+  color: #ff9800;
+  margin-bottom: 8px;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.crm-header h3 {
+  color: #fff;
+  margin-bottom: 18px;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.login-options {
+  margin: 15px 0;
+}
+
+.login-options label {
+  display: block;
+  margin: 5px 0;
+}
+
+
+.login-form {
+  margin-top: 20px;
+}
+
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #ff9800;
+  letter-spacing: 0.5px;
+}
+
+
+.form-group input {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid #ff9800;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #ffa726;
+  outline: none;
+}
+
+/* Estilo para placeholder escuro */
+.form-group input::placeholder {
+  /* color: #ff9800; */
+  opacity: 1;
+}
+#crm-select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ff9800;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+#crm-select option {
+  color: #ff9800;
+}
+
+
+#crm-login-btn, #crm-service-btn, #crm-back-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #ff9800 60%, #ff5722 100%);
+  color: #181818;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s;
+}
+
+#crm-login-btn:hover, #crm-service-btn:hover, #crm-back-btn:hover {
+  background: linear-gradient(90deg, #ff5722 60%, #ff9800 100%);
+  color: #fff;
+}
+
+
+.forgot-password, .crm-link {
+  color: #ff9800;
+  text-align: center;
+  margin-top: 12px;
+  cursor: pointer;
+  font-size: 0.98rem;
+}
+
+.forgot-password:hover, .crm-link:hover {
+  text-decoration: underline;
+  color: #ff5722;
+}
+
+.service-selection {
+  margin-top: 30px;
+}
+
+.crm-main-panel h2 {
+  color: #000;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
